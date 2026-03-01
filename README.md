@@ -11,4 +11,4 @@ This project is created as part of my learning in Programming in C.
 - Beginner friendly
 
 ## Author
-Roopa – CSE Student
+Rudramma – CSE Student
